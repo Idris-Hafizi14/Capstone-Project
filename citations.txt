@@ -1,0 +1,35 @@
+=== CITATIONS ===
+Keep this file in your capstone folder. Add to it as you go.
+If you borrowed it, cite it. If AI made it, cite it. Not sure? Cite it.
+
+AI-ASSISTED CODE
+----------------
+Tool:
+Prompt:
+Used in:
+Changes:
+
+AI-GENERATED MEDIA
+------------------
+File:
+Tool:
+Prompt:
+
+MEDIA SOURCES
+-------------
+What it is:
+  File:
+  Source:
+  URL:
+  License:
+
+Font
+  Name:
+  Source:   Google Fonts
+  URL:
+  License:  SIL Open Font License
+
+Icon set
+  Source:   Phosphor Icons
+  URL:      https://phosphoricons.com
+  License:  MIT
